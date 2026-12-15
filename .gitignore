@@ -1,0 +1,53 @@
+# Environment and credentials
+.env
+.env.*
+!.env.example
+wp-config.php
+auth.json
+.npmrc
+*.pem
+*.key
+*.pfx
+*.p12
+*.sql
+*.sqlite
+*.sqlite3
+
+# Dependencies
+node_modules/
+vendor/
+
+# Generated assets
+dist/
+coverage/
+public/build/
+*.log
+
+# Laravel runtime
+storage/logs/
+storage/framework/cache/
+storage/framework/sessions/
+storage/framework/views/
+storage/app/private/
+storage/app/public/
+bootstrap/cache/*.php
+
+# WordPress runtime
+wp-content/uploads/
+wp-content/cache/
+wp-content/upgrade/
+wp-content/backups/
+
+# Local environments and backups
+06_LocalWP/
+10_Builds/
+12_Backups/
+*.zip
+*.tar.gz
+
+# Operating system and editor
+.DS_Store
+Thumbs.db
+Desktop.ini
+.idea/
+.vscode/

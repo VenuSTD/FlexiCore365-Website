@@ -1,0 +1,10 @@
+{
+  "product": "FlexiCore365 Website",
+  "publisher": "STDynamics Pvt Ltd",
+  "version": "2.0.0.0",
+  "requirementsBaseline": "FC365-WEB-REQ-v1.1",
+  "buildNumber": null,
+  "status": "repository-initialization",
+  "releaseApproved": false,
+  "productionDeploymentApproved": false
+}
